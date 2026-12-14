@@ -1,0 +1,18 @@
+{
+  "type": "request_clarification",
+  "message": "I need a little more detail before searching for jobs.",
+  "questions": [
+    {
+      "field": "target_role",
+      "question": "Which developer or engineering specialization are you targeting?",
+      "placeholder": "e.g. Backend Developer, Frontend Developer, Full Stack Developer",
+      "required": true
+    }
+  ],
+  "current_request": {
+    "target_role": "Developer",
+    "target_location": "India",
+    "experience_level": "Any",
+    "target_job_count": 20
+  }
+}
